@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27 21:47 UTC",
+ "updated": "2026-11-28 20:42 UTC",
  "sources": [
   {
    "source": "Adobe (Workday)",
@@ -79,7 +79,7 @@
   {
    "source": "Microsoft",
    "ok": true,
-   "count": 57
+   "count": 56
   },
   {
    "source": "Motional (Greenhouse)",
@@ -89,7 +89,7 @@
   {
    "source": "NVIDIA (Workday)",
    "ok": true,
-   "count": 50
+   "count": 51
   },
   {
    "source": "Nuro (Greenhouse)",
@@ -1218,18 +1218,6 @@
   {
    "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-   "location": "San Francisco, CA, USA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
-   "posted": "2026-10-23",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "location": "Mountain View, CA, USA",
    "regions": [
     "US"
@@ -1238,6 +1226,18 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
    "posted": "2026-10-01",
    "first_seen": "2026-10-01"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+   "location": "San Francisco, CA, USA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+   "posted": "2026-10-23",
+   "first_seen": "2026-10-24"
   },
   {
    "company": "Waymo",
@@ -1757,15 +1757,15 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
-   "location": "United States, Washington, Redmond",
+   "title": "Research Intern - Machine Learning at MSR NYC",
+   "location": "United States, New York, New York; United States, Massachusetts, Cambridge",
    "regions": [
     "US"
    ],
    "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-27"
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
+   "posted": "2026-10-16",
+   "first_seen": "2026-11-28"
   },
   {
    "company": "Adobe",
@@ -2441,18 +2441,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "Applied Science: Internship Opportunities - Redmond",
-   "location": "United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556986141",
-   "posted": "2026-11-12",
-   "first_seen": "2026-11-12"
-  },
-  {
-   "company": "Microsoft",
    "title": "Applied Science: PhD Internship Opportunities - Multiple Locations",
    "location": "United States, Washington, Redmond; United States, California, Mountain View",
    "regions": [
@@ -2526,18 +2514,6 @@
   {
    "company": "Microsoft",
    "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
-   "location": "United States, Washington, Redmond; United States, California, Mountain View",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076159",
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
    "location": "United States, California, Mountain View; United States, Washington, Redmond",
    "regions": [
     "US"
@@ -2545,6 +2521,18 @@
    "tier": "research",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
    "posted": "2026-11-20",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
+   "location": "United States, Washington, Redmond; United States, California, Mountain View",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076159",
+   "posted": "2026-11-19",
    "first_seen": "2026-11-20"
   },
   {
@@ -2870,6 +2858,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
    "posted": "2026-10-13",
    "first_seen": "2026-10-14"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Machine Learning for Biology and Healthcare",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
+   "posted": "2026-11-25",
+   "first_seen": "2026-11-27"
   },
   {
    "company": "Microsoft",
@@ -4002,24 +4002,24 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce Knowledge Graph) - 2027 Start (PhD)",
-   "location": "Seattle, Washington, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7676650607912601861",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce Knowledge Graph) - 2027 Start (PhD)",
    "location": "San Jose, California, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7676652813409552645",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce Knowledge Graph) - 2027 Start (PhD)",
+   "location": "Seattle, Washington, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7676650607912601861",
    "posted": "",
    "first_seen": "2026-09-24"
   },
