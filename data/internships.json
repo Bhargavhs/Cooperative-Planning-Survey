@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 20:42 UTC",
+ "updated": "2026-11-29 21:05 UTC",
  "sources": [
   {
    "source": "Adobe (Workday)",
@@ -89,7 +89,7 @@
   {
    "source": "NVIDIA (Workday)",
    "ok": true,
-   "count": 51
+   "count": 50
   },
   {
    "source": "Nuro (Greenhouse)",
@@ -1756,18 +1756,6 @@
    "first_seen": "2026-11-13"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Machine Learning at MSR NYC",
-   "location": "United States, New York, New York; United States, Massachusetts, Cambridge",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
-   "posted": "2026-10-16",
-   "first_seen": "2026-11-28"
-  },
-  {
    "company": "Adobe",
    "title": "2027 Intern - AI & Architecture",
    "location": "San Jose",
@@ -2514,18 +2502,6 @@
   {
    "company": "Microsoft",
    "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
-   "posted": "2026-11-20",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
    "location": "United States, Washington, Redmond; United States, California, Mountain View",
    "regions": [
     "US"
@@ -2533,6 +2509,18 @@
    "tier": "research",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076159",
    "posted": "2026-11-19",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
+   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
+   "posted": "2026-11-20",
    "first_seen": "2026-11-20"
   },
   {
@@ -2849,15 +2837,15 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
-   "location": "United States, Massachusetts, Cambridge",
+   "title": "Research Intern - Machine Learning at MSR NYC",
+   "location": "United States, New York, New York; United States, Massachusetts, Cambridge",
    "regions": [
     "US"
    ],
    "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
-   "posted": "2026-10-13",
-   "first_seen": "2026-10-14"
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
+   "posted": "2026-10-16",
+   "first_seen": "2026-11-28"
   },
   {
    "company": "Microsoft",
@@ -2870,6 +2858,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
    "posted": "2026-11-25",
    "first_seen": "2026-11-27"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Machine Learning for Biology and Healthcare",
+   "location": "United States, Massachusetts, Cambridge",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
+   "posted": "2026-10-13",
+   "first_seen": "2026-10-14"
   },
   {
    "company": "Microsoft",
