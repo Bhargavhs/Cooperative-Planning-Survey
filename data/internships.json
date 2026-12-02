@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01 03:26 UTC",
+ "updated": "2026-12-02 11:32 UTC",
  "sources": [
   {
    "source": "Adobe (Workday)",
-   "ok": true,
-   "count": 91
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Agility Robotics (Greenhouse)",
@@ -14,7 +14,7 @@
   {
    "source": "Amazon",
    "ok": true,
-   "count": 41
+   "count": 39
   },
   {
    "source": "Anthropic (Greenhouse)",
@@ -24,7 +24,7 @@
   {
    "source": "Bosch (SmartRecruiters)",
    "ok": true,
-   "count": 21
+   "count": 19
   },
   {
    "source": "CRED (Lever)",
@@ -49,7 +49,7 @@
   {
    "source": "Google",
    "ok": true,
-   "count": 15
+   "count": 12
   },
   {
    "source": "Grab (SmartRecruiters)",
@@ -63,8 +63,8 @@
   },
   {
    "source": "Intel (Workday)",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Kodiak (Greenhouse)",
@@ -78,8 +78,8 @@
   },
   {
    "source": "Microsoft",
-   "ok": true,
-   "count": 56
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Motional (Greenhouse)",
@@ -88,13 +88,13 @@
   },
   {
    "source": "NVIDIA (Workday)",
-   "ok": true,
-   "count": 50
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Nuro (Greenhouse)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "source": "OpenAI (Ashby)",
@@ -119,12 +119,12 @@
   {
    "source": "Skydio (Ashby)",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "source": "TikTok",
    "ok": true,
-   "count": 215
+   "count": 197
   },
   {
    "source": "Toyota Research Institute (Lever)",
@@ -196,52 +196,16 @@
  ],
  "jobs": [
   {
-   "company": "Toyota Research Institute",
-   "title": "Robotics Intern, Mobile Manipulation",
-   "location": "Los Altos, CA",
+   "company": "Skydio",
+   "title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)",
+   "location": "San Mateo, California, United States",
    "regions": [
     "US"
    ],
    "tier": "core",
-   "url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
-   "location": "Mountain View, California, United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
-   "location": "Mountain View, CA, USA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "company": "Zoox",
-   "title": "PhD Data Scientist Intern [Summer 2027]",
-   "location": "Foster City, CA; Boston, MA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-01"
+   "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02"
   },
   {
    "company": "Amazon",
@@ -592,18 +556,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "company": "Nuro",
-   "title": "Software Engineer, AI Platform - Intern",
-   "location": "Mountain View, California (HQ)",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://nuro.ai/careersitem?gh_jid=7351061",
-   "posted": "2025-10-22",
-   "first_seen": "2026-09-24"
-  },
-  {
    "company": "Physical Intelligence",
    "title": "Research Internships",
    "location": "San Francisco",
@@ -734,18 +686,6 @@
    "url": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a",
    "posted": "2026-11-09",
    "first_seen": "2026-11-09"
-  },
-  {
-   "company": "TikTok",
-   "title": "Research Scientist Intern (TikTok Recommendation-LLMs, RL, GenAI) - 2026 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://lifeattiktok.com/search/7519766495683053832",
-   "posted": "",
-   "first_seen": "2026-09-24"
   },
   {
    "company": "Toyota Research Institute",
@@ -977,30 +917,6 @@
   },
   {
    "company": "Toyota Research Institute",
-   "title": "Research Intern, Continual Adaptation for Robotics",
-   "location": "Cambridge, MA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac",
-   "posted": "2026-11-13",
-   "first_seen": "2026-11-13"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Research Intern, Spatial Intelligence for Robotics",
-   "location": "Cambridge, MA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e",
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "company": "Toyota Research Institute",
    "title": "Robotics Intern, Agentic Robotics",
    "location": "Cambridge, MA",
    "regions": [
@@ -1010,6 +926,18 @@
    "url": "https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49",
    "posted": "2026-11-17",
    "first_seen": "2026-11-17"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern, Continual Adaptation for Robotics",
+   "location": "Cambridge, MA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac",
+   "posted": "2026-11-13",
+   "first_seen": "2026-11-13"
   },
   {
    "company": "Toyota Research Institute",
@@ -1073,6 +1001,30 @@
   },
   {
    "company": "Toyota Research Institute",
+   "title": "Robotics Intern, Manipulation",
+   "location": "Los Altos, CA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd",
+   "posted": "2026-11-04",
+   "first_seen": "2026-11-05"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern, Mobile Manipulation",
+   "location": "Los Altos, CA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "company": "Toyota Research Institute",
    "title": "Robotics Intern, Post-Training and Continual Learning",
    "location": "Los Altos, CA",
    "regions": [
@@ -1082,6 +1034,18 @@
    "url": "https://jobs.lever.co/tri/f6541d1f-b72f-456f-829f-bf118ac10c43",
    "posted": "2026-10-26",
    "first_seen": "2026-10-27"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern, Spatial Intelligence for Robotics",
+   "location": "Cambridge, MA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e",
+   "posted": "2026-11-16",
+   "first_seen": "2026-11-16"
   },
   {
    "company": "Toyota Research Institute",
@@ -1142,18 +1106,6 @@
    "url": "https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Robotics Research Intern, Manipulation",
-   "location": "Los Altos, CA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd",
-   "posted": "2026-11-04",
-   "first_seen": "2026-11-05"
   },
   {
    "company": "Waabi",
@@ -1266,18 +1218,6 @@
   {
    "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-   "location": "Mountain View, CA, USA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
-   "posted": "2026-10-01",
-   "first_seen": "2026-10-01"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "location": "San Francisco, CA, USA",
    "regions": [
     "US"
@@ -1286,6 +1226,18 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
    "posted": "2026-10-23",
    "first_seen": "2026-10-24"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
+   "posted": "2026-10-01",
+   "first_seen": "2026-10-01"
   },
   {
    "company": "Waymo",
@@ -1493,6 +1445,18 @@
   },
   {
    "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
+   "location": "Mountain View, California, United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "company": "Waymo",
    "title": "2027 Summer Intern, PhD, Learning-Based Behavior for Special Vehicles",
    "location": "Mountain View, California",
    "regions": [
@@ -1637,6 +1601,18 @@
   },
   {
    "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "company": "Waymo",
    "title": "2027 Summer Intern, PhD, Research, Post Training",
    "location": "Mountain View, CA, USA: San Francisco, CA, USA",
    "regions": [
@@ -1745,6 +1721,18 @@
   },
   {
    "company": "Zoox",
+   "title": "PhD Data Scientist Intern [Summer 2027]",
+   "location": "Foster City, CA; Boston, MA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "company": "Zoox",
    "title": "PhD Software Engineer Intern, Autonomy Software [Summer 2027]",
    "location": "Foster City, CA",
    "regions": [
@@ -1790,18 +1778,6 @@
    "url": "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f",
    "posted": "2026-11-12",
    "first_seen": "2026-11-13"
-  },
-  {
-   "company": "Bosch",
-   "title": "Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools",
-   "location": "Atlanta, GA, United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164350259",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-01"
   },
   {
    "company": "Adobe",
@@ -1862,18 +1838,6 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016",
    "posted": "",
    "first_seen": "2026-10-19"
-  },
-  {
-   "company": "Amazon",
-   "title": "Data Scientist I 6M Intern",
-   "location": "Chennai, TN India",
-   "regions": [
-    "IN"
-   ],
-   "tier": "research",
-   "url": "https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24"
   },
   {
    "company": "Amazon",
@@ -1973,18 +1937,6 @@
   },
   {
    "company": "Bosch",
-   "title": "Intern, HVAC AI Research",
-   "location": "Singapore, Singapore, Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "research",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158270689",
-   "posted": "2026-10-28",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "company": "Bosch",
    "title": "Intern, HVAC Research",
    "location": "Singapore, Singapore, Singapore",
    "regions": [
@@ -2018,6 +1970,18 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161841434",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16"
+  },
+  {
+   "company": "Bosch",
+   "title": "Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools",
+   "location": "Atlanta, GA, United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164350259",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01"
   },
   {
    "company": "Bosch",
@@ -2141,30 +2105,6 @@
   },
   {
    "company": "Google",
-   "title": "Student Researcher, 2027",
-   "location": "India",
-   "regions": [
-    "IN"
-   ],
-   "tier": "research",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/125423735539671750-student-researcher-2027",
-   "posted": "2026-11-04",
-   "first_seen": "2026-11-04"
-  },
-  {
-   "company": "Google",
-   "title": "Student Researcher, BS/MS, Fall 2026",
-   "location": "Mountain View, CA, USA; Ann Arbor, MI, USA; Atlanta, GA, USA; Austin, TX, USA",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/132362676918461126-student-researcher-bs-ms-fall-2026",
-   "posted": "2026-07-20",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "Google",
    "title": "Student Researcher, BS/MS, Winter-Summer 2027",
    "location": "Mountain View, CA, USA; Ann Arbor, MI, USA; Atlanta, GA, USA; Austin, TX, USA",
    "regions": [
@@ -2173,18 +2113,6 @@
    "tier": "research",
    "url": "https://www.google.com/about/careers/applications/jobs/results/131518356678156998-student-researcher-bs-ms-winter-summer-2027",
    "posted": "2026-09-14",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "Google",
-   "title": "Student Researcher, PhD, Fall 2026",
-   "location": "Mountain View, CA, USA; Ann Arbor, MI, USA; Atlanta, GA, USA; Austin, TX, USA",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/83535564552184518-student-researcher-phd-fall-2026",
-   "posted": "2026-07-20",
    "first_seen": "2026-09-24"
   },
   {
@@ -3389,18 +3317,6 @@
   },
   {
    "company": "TikTok",
-   "title": "(General Hire) Research Scientist Intern (Monetization Technology) - 2026 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7559026733786548488",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
    "title": "AI Agent Algorithm Engineer Intern (Global E-Commerce,  Affiliate) - 2027 Start",
    "location": "Singapore, Singapore, Singapore",
    "regions": [
@@ -3569,18 +3485,6 @@
   },
   {
    "company": "TikTok",
-   "title": "AI Machine Learning Engineer Intern (TikTok Search) - 2026 Start (PhD)",
-   "location": "Singapore, Singapore, Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7531716084228278536",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
    "title": "AI Security Analysis Intern (TikTok Shop-Security)- 2027 Start",
    "location": "Singapore, Singapore, Singapore",
    "regions": [
@@ -3590,6 +3494,18 @@
    "url": "https://lifeattiktok.com/search/7670049572916267317",
    "posted": "",
    "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "AI for SE Research Intern (TikTok Generalized Arch) - 2027 Start (PhD)",
+   "location": "San Jose, California, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7704981006856145205",
+   "posted": "",
+   "first_seen": "2026-11-07"
   },
   {
    "company": "TikTok",
@@ -3617,18 +3533,6 @@
   },
   {
    "company": "TikTok",
-   "title": "Algorithm Engineer Intern (Global Live - Strategy) - 2026 Start (PhD)",
-   "location": "Singapore, Singapore, Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7533083363810330887",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
    "title": "Algorithm Engineer Intern (Global Live - Strategy) - 2027 Start (PhD)",
    "location": "Singapore, Singapore, Singapore",
    "regions": [
@@ -3636,18 +3540,6 @@
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7663388217185470773",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Algorithm Engineer Intern (Global Live Operation Intelligence) - 2026 Start (PHD)",
-   "location": "Singapore, Singapore, Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7533124079211399432",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -3665,30 +3557,6 @@
   },
   {
    "company": "TikTok",
-   "title": "Applied Scientist Intern (Recommendation AI Lab) -  2026 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7659527183984019765",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Backend Engineer Intern (TikTok Recommendation Architecture) - 2026 Start (PhD)",
-   "location": "Singapore, Singapore, Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7532073373783853320",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
    "title": "Client Security & Data Foundation Machine Learning Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)",
    "location": "San Jose, California, United States of America",
    "regions": [
@@ -3698,18 +3566,6 @@
    "url": "https://lifeattiktok.com/search/7708750900450134325",
    "posted": "",
    "first_seen": "2026-11-17"
-  },
-  {
-   "company": "TikTok",
-   "title": "Data Science Intern (Advertisement Team) - 2026 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7602395891774802181",
-   "posted": "",
-   "first_seen": "2026-09-24"
   },
   {
    "company": "TikTok",
@@ -3785,18 +3641,6 @@
   },
   {
    "company": "TikTok",
-   "title": "Data Scientist Intern (TikTok Shop User Product DS) - 2026 Start (PhD)",
-   "location": "Seattle, Washington, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7532254890627696903",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
    "title": "Data Scientist Intern (VOD Data) - 2027 Summer",
    "location": "San Jose, California, United States of America",
    "regions": [
@@ -3840,18 +3684,6 @@
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7665646635395188997",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "LLM Algorithm Research Scientist Code AI Intern (AI Innovation Center) - 2026 Start (PhD)",
-   "location": "Singapore, Singapore, Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7533509326340049159",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -4134,24 +3966,24 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)",
-   "location": "Seattle, Washington, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7672920375646488885",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)",
    "location": "San Jose, California, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7686283601340369205",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)",
+   "location": "Seattle, Washington, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7672920375646488885",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -4505,18 +4337,6 @@
   },
   {
    "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (Trust & Safety) - 2026 Start (PhD)",
-   "location": "Singapore, Singapore, Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7533150108277623048",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
    "title": "Machine Learning MLOps Intern (Global SRE) - 2027 Summer",
    "location": "San Jose, California, United States of America",
    "regions": [
@@ -4577,18 +4397,6 @@
   },
   {
    "company": "TikTok",
-   "title": "Multimodal Algo Researcher Intern (AI Innovation Center) - 2026 Start (PhD)",
-   "location": "Singapore, Singapore, Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7533507587720726791",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
    "title": "Multimodal LLM Algorithm Engineer Intern (Global E-Commerce, Knowledge Graph) - 2027 Start",
    "location": "Singapore, Singapore, Singapore",
    "regions": [
@@ -4637,18 +4445,6 @@
   },
   {
    "company": "TikTok",
-   "title": "Research Engineer Intern (Ads ML Infra) - 2026 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7559986947671673095",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
    "title": "Research Engineer Intern (Agentic Systems & AI Infrastructure - TikTok-Generalized Arch) - 2027 Start (PhD)",
    "location": "San Jose, California, United States of America",
    "regions": [
@@ -4661,19 +4457,7 @@
   },
   {
    "company": "TikTok",
-   "title": "Research Engineer Intern (TikTok Generalized Arch) - 2027 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7704981006856145205",
-   "posted": "",
-   "first_seen": "2026-11-07"
-  },
-  {
-   "company": "TikTok",
-   "title": "Research Engineer Intern (TikTok Generalized Arch) - 2027 Start (PhD)",
+   "title": "Research Engineer Intern(TikTok Generalized Arch-AI for Data) - 2027 Start (PhD)",
    "location": "San Jose, California, United States of America",
    "regions": [
     "US"
@@ -4697,18 +4481,6 @@
   },
   {
    "company": "TikTok",
-   "title": "Research Scientist Intern (Ads Integrity) - 2026 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7546726994756651282",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
    "title": "Research Scientist Intern (Data-TnS-Algo-Foundations & Intelligence Service) - 2027 Start (PhD)",
    "location": "San Jose, California, United States of America",
    "regions": [
@@ -4716,18 +4488,6 @@
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7662677746436524293",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Research Scientist Intern (Monetization GenAI) - 2026 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7535623435700766984",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -4805,30 +4565,6 @@
   },
   {
    "company": "TikTok",
-   "title": "Researcher Intern (Intelligent Creation-Vision and Graphics) - 2026 Start (PhD)",
-   "location": "Seattle, Washington, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7533685770852059410",
-   "posted": "",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "company": "TikTok",
-   "title": "Researcher Intern (Vision and Graphics) - 2026 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7528196025854380306",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
    "title": "Software Engineer Intern (AI Agent & Global Revenue Platform) - 2027 Summer",
    "location": "San Jose, California, United States of America",
    "regions": [
@@ -4848,18 +4584,6 @@
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7668696895234197813",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Software Engineer Intern (Recommendation Infrastructure) - 2026 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7533010433386809607",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -4922,18 +4646,6 @@
    "url": "https://lifeattiktok.com/search/7670062655184308533",
    "posted": "",
    "first_seen": "2026-09-24"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Hardware Applications Engineering Intern, Physical AI – Summer 2027",
-   "location": "US, CA, Santa Clara",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
-   "posted": "",
-   "first_seen": "2026-12-01"
   },
   {
    "company": "Adobe",
@@ -5201,18 +4913,6 @@
   },
   {
    "company": "Amazon",
-   "title": "Software Developer Intern, Field Innovation, Security Search and Observability (SSO)",
-   "location": "Singapore,  Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10544261/software-developer-intern-field-innovation-security-search-and-observability-sso",
-   "posted": "2026-09-16",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "Amazon",
    "title": "Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA)",
    "location": "Redmond, WA United States",
    "regions": [
@@ -5378,18 +5078,6 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160208440",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06"
-  },
-  {
-   "company": "Bosch",
-   "title": "Software Engineering Co-Op - Spring 2027",
-   "location": "Fountain Inn, SC, United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156311682",
-   "posted": "2026-10-19",
-   "first_seen": "2026-10-19"
   },
   {
    "company": "Bosch",
@@ -5654,6 +5342,18 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607",
    "posted": "",
    "first_seen": "2026-10-30"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Hardware Applications Engineering Intern, Physical AI – Summer 2027",
+   "location": "US, CA, Santa Clara",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
+   "posted": "",
+   "first_seen": "2026-12-01"
   },
   {
    "company": "NVIDIA",
