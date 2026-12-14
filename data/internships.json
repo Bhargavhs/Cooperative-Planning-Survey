@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 05:03 UTC",
+ "updated": "2026-12-14 04:10 UTC",
  "sources": [
   {
    "source": "Adobe (Workday)",
@@ -54,7 +54,7 @@
   {
    "source": "Grab (SmartRecruiters)",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "source": "Groww (Greenhouse)",
@@ -1242,18 +1242,6 @@
   {
    "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-   "location": "San Francisco, CA, USA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
-   "posted": "2026-10-23",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "location": "Mountain View, CA, USA",
    "regions": [
     "US"
@@ -1262,6 +1250,18 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
    "posted": "2026-10-01",
    "first_seen": "2026-10-01"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+   "location": "San Francisco, CA, USA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+   "posted": "2026-10-23",
+   "first_seen": "2026-10-24"
   },
   {
    "company": "Waymo",
@@ -1790,18 +1790,6 @@
    "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - OneDrive and SharePoint",
-   "location": "United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-13"
   },
   {
    "company": "Adobe",
@@ -2906,6 +2894,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
    "posted": "2026-10-30",
    "first_seen": "2026-10-31"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - OneDrive and SharePoint",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-13"
   },
   {
    "company": "Microsoft",
@@ -4110,18 +4110,6 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce Recommendation/Search Alliance) - 2027 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7694045967754889477",
-   "posted": "",
-   "first_seen": "2026-10-08"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation/Search Alliance) - 2027 Start (PhD)",
    "location": "Seattle, Washington, United States of America",
    "regions": [
     "US"
@@ -4130,6 +4118,18 @@
    "url": "https://lifeattiktok.com/search/7670247810111768837",
    "posted": "",
    "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation/Search Alliance) - 2027 Start (PhD)",
+   "location": "San Jose, California, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7694045967754889477",
+   "posted": "",
+   "first_seen": "2026-10-08"
   },
   {
    "company": "TikTok",
@@ -4672,30 +4672,6 @@
    "first_seen": "2026-09-24"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - MSR Software-Hardware Co-design",
-   "location": "United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-   "posted": "2026-11-13",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Software Engineering Intern - CTJ - TS",
-   "location": "United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556983221",
-   "posted": "2026-09-11",
-   "first_seen": "2026-12-13"
-  },
-  {
    "company": "Adobe",
    "title": "2027 Intern - Security Engineer",
    "location": "San Jose",
@@ -5087,6 +5063,30 @@
     "US"
    ],
    "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
    "posted": "2026-12-04",
    "first_seen": "2026-12-04"
@@ -5114,30 +5114,6 @@
    "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
    "posted": "2026-12-04",
    "first_seen": "2026-12-04"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08"
   },
   {
    "company": "Amazon",
@@ -5404,18 +5380,6 @@
    "first_seen": "2026-09-24"
   },
   {
-   "company": "Grab",
-   "title": "Intern, Software Engineer - Backend",
-   "location": "Singapore, , Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "eng",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000155671079",
-   "posted": "2026-10-15",
-   "first_seen": "2026-10-15"
-  },
-  {
    "company": "Intel",
    "title": "AI Hardware Engineering Intern",
    "location": "US, California, Santa Clara; US, California, Folsom",
@@ -5513,6 +5477,18 @@
   },
   {
    "company": "Microsoft",
+   "title": "Research Intern - MSR Software-Hardware Co-design",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
+   "posted": "2026-11-13",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "company": "Microsoft",
    "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
    "location": "United States, Washington, Redmond",
    "regions": [
@@ -5534,6 +5510,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
    "posted": "2026-12-07",
    "first_seen": "2026-12-08"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Software Engineering Intern - CTJ - TS",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556983221",
+   "posted": "2026-09-11",
+   "first_seen": "2026-12-13"
   },
   {
    "company": "Microsoft",
