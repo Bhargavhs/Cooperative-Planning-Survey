@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 06:15 UTC",
+ "updated": "2026-12-16 21:35 UTC",
  "sources": [
   {
    "source": "Adobe (Workday)",
@@ -14,7 +14,7 @@
   {
    "source": "Amazon",
    "ok": true,
-   "count": 56
+   "count": 57
   },
   {
    "source": "Anthropic (Greenhouse)",
@@ -44,7 +44,7 @@
   {
    "source": "Figure AI (Greenhouse)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "source": "Google",
@@ -124,7 +124,7 @@
   {
    "source": "TikTok",
    "ok": true,
-   "count": 184
+   "count": 185
   },
   {
    "source": "Toyota Research Institute (Lever)",
@@ -139,7 +139,7 @@
   {
    "source": "Waymo (Greenhouse)",
    "ok": true,
-   "count": 41
+   "count": 40
   },
   {
    "source": "Wayve (Greenhouse)",
@@ -350,18 +350,6 @@
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
    "posted": "2026-12-14",
    "first_seen": "2026-12-15"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Validation Engineering Intern [Winter 2027]",
-   "location": "San Jose, CA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4606072006",
-   "posted": "2025-10-01",
-   "first_seen": "2026-10-07"
   },
   {
    "company": "Intel",
@@ -1337,18 +1325,6 @@
   },
   {
    "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
-   "location": "Mountain View, California, USA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795",
-   "posted": "2026-09-21",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning",
    "location": "Mountain View, CA, USA",
    "regions": [
@@ -1766,6 +1742,18 @@
    "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
+  },
+  {
+   "company": "Amazon",
+   "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+   "location": "Boston, MA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-16"
   },
   {
    "company": "Adobe",
@@ -4624,6 +4612,18 @@
    "first_seen": "2026-12-16"
   },
   {
+   "company": "TikTok",
+   "title": "Software Engineer Intern (Video-on-Demand Algorithm) - 2027 Summer",
+   "location": "San Jose, California, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://lifeattiktok.com/search/7670281449669790005",
+   "posted": "",
+   "first_seen": "2026-12-16"
+  },
+  {
    "company": "Adobe",
    "title": "2027 Intern - Security Engineer",
    "location": "San Jose",
@@ -5063,6 +5063,18 @@
     "US"
    ],
    "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
    "posted": "2026-12-04",
    "first_seen": "2026-12-04"
@@ -5136,18 +5148,6 @@
    ],
    "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
   },
