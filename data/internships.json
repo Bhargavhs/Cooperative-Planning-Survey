@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 21:25 UTC",
+ "updated": "2026-12-23 19:29 UTC",
  "sources": [
   {
    "source": "Adobe (Workday)",
@@ -14,7 +14,7 @@
   {
    "source": "Amazon",
    "ok": true,
-   "count": 57
+   "count": 56
   },
   {
    "source": "Anthropic (Greenhouse)",
@@ -24,7 +24,7 @@
   {
    "source": "Bosch (SmartRecruiters)",
    "ok": true,
-   "count": 16
+   "count": 18
   },
   {
    "source": "CRED (Lever)",
@@ -79,12 +79,12 @@
   {
    "source": "Microsoft",
    "ok": true,
-   "count": 70
+   "count": 66
   },
   {
    "source": "Motional (Greenhouse)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "source": "NVIDIA (Workday)",
@@ -94,7 +94,7 @@
   {
    "source": "Nuro (Greenhouse)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "source": "OpenAI (Ashby)",
@@ -129,7 +129,7 @@
   {
    "source": "Toyota Research Institute (Lever)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "source": "Waabi (Lever)",
@@ -139,7 +139,7 @@
   {
    "source": "Waymo (Greenhouse)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "source": "Wayve (Greenhouse)",
@@ -196,88 +196,40 @@
  ],
  "jobs": [
   {
-   "company": "Kodiak",
-   "title": "Software Internships - General Application",
-   "location": "Mountain View, CA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://job-boards.greenhouse.io/kodiak/jobs/4560162009",
-   "posted": "2026-12-21",
-   "first_seen": "2026-12-21"
-  },
-  {
    "company": "Motional",
-   "title": "2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry)",
-   "location": "Pittsburgh, Pennsylvania, United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
-   "posted": "2026-12-21",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "company": "Motional",
-   "title": "2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System)",
+   "title": "2027 Research Engineering Intern – PhD – Infrastructure  (ML Evaluation)",
    "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
    "regions": [
     "US"
    ],
    "tier": "core",
-   "url": "https://motional.com/open-positions/?gh_jid=8240616003#/8240616003",
+   "url": "https://motional.com/open-positions/?gh_jid=8241034003#/8241034003",
    "posted": "2026-12-21",
-   "first_seen": "2026-12-21"
+   "first_seen": "2026-12-23"
   },
   {
-   "company": "Motional",
-   "title": "2027 Research Engineering Intern – PhD – Actions (Motion Planning)",
-   "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
+   "company": "Nuro",
+   "title": "2027 Summer Intern, MS/PhD, Scenario Reconstruction",
+   "location": "Mountain View, California (HQ)",
    "regions": [
     "US"
    ],
    "tier": "core",
-   "url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003",
+   "url": "https://nuro.ai/careersitem?gh_jid=8470431",
    "posted": "2026-12-21",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "company": "Motional",
-   "title": "2027 Research Engineering Intern – PhD – Behaviors",
-   "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003",
-   "posted": "2026-12-21",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "company": "Motional",
-   "title": "2027 Research Engineering Intern – PhD – Infrastructure (Data Mining)",
-   "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://motional.com/open-positions/?gh_jid=8240747003#/8240747003",
-   "posted": "2026-12-21",
-   "first_seen": "2026-12-21"
+   "first_seen": "2026-12-23"
   },
   {
    "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineer",
-   "location": "San Francisco, California",
+   "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
+   "location": "Mountain View, California",
    "regions": [
     "US"
    ],
    "tier": "core",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731",
-   "posted": "2026-09-14",
-   "first_seen": "2026-12-21"
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
   },
   {
    "company": "Amazon",
@@ -448,6 +400,18 @@
    "first_seen": "2026-11-04"
   },
   {
+   "company": "Kodiak",
+   "title": "Software Internships - General Application",
+   "location": "Mountain View, CA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://job-boards.greenhouse.io/kodiak/jobs/4560162009",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "company": "Microsoft",
    "title": "AV Producer INTERN",
    "location": "India, Multiple Locations, Multiple Locations",
@@ -470,6 +434,66 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557043754",
    "posted": "2026-10-19",
    "first_seen": "2026-11-16"
+  },
+  {
+   "company": "Motional",
+   "title": "2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry)",
+   "location": "Pittsburgh, Pennsylvania, United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Motional",
+   "title": "2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System)",
+   "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://motional.com/open-positions/?gh_jid=8240616003#/8240616003",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Motional",
+   "title": "2027 Research Engineering Intern – PhD – Actions (Motion Planning)",
+   "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Motional",
+   "title": "2027 Research Engineering Intern – PhD – Behaviors",
+   "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Motional",
+   "title": "2027 Research Engineering Intern – PhD – Infrastructure (Data Mining)",
+   "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://motional.com/open-positions/?gh_jid=8240747003#/8240747003",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
   },
   {
    "company": "Motional",
@@ -929,18 +953,6 @@
   },
   {
    "company": "Toyota Research Institute",
-   "title": "Human Interactive Driving Research Intern, Decision-Making for Driving at the Limits",
-   "location": "Los Altos, CA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://jobs.lever.co/tri/3e69a8d4-6286-4d00-8677-7597e98fdb56",
-   "posted": "2026-10-29",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "company": "Toyota Research Institute",
    "title": "Human Interactive Driving Research Intern, Learning-Based Control for Safe Autonomous Driving",
    "location": "Los Altos, CA",
    "regions": [
@@ -1314,18 +1326,6 @@
   {
    "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-   "location": "San Francisco, CA, USA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
-   "posted": "2026-10-23",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "location": "Mountain View, CA, USA",
    "regions": [
     "US"
@@ -1334,6 +1334,18 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
    "posted": "2026-10-01",
    "first_seen": "2026-10-01"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+   "location": "San Francisco, CA, USA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+   "posted": "2026-10-23",
+   "first_seen": "2026-10-24"
   },
   {
    "company": "Waymo",
@@ -1385,6 +1397,18 @@
   },
   {
    "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer",
+   "location": "San Francisco, California",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731",
+   "posted": "2026-09-14",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
    "location": "Mountain View, CA, USA",
    "regions": [
@@ -1394,18 +1418,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385",
    "posted": "2026-10-23",
    "first_seen": "2026-10-24"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
-   "location": "Mountain View, CA, USA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
-   "posted": "2026-09-30",
-   "first_seen": "2026-09-30"
   },
   {
    "company": "Waymo",
@@ -1454,18 +1466,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
    "posted": "2026-12-10",
    "first_seen": "2026-12-11"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
-   "location": "Mountain View, California",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08"
   },
   {
    "company": "Waymo",
@@ -1816,28 +1816,40 @@
    "first_seen": "2026-12-08"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Algorithms for Inference Acceleration",
-   "location": "United States, California, Mountain View",
+   "company": "Bosch",
+   "title": "AI/ML: Foundation Models - Intern",
+   "location": "Sunnyvale, CA, United States",
    "regions": [
     "US"
    ],
    "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
-   "posted": "2026-12-21",
-   "first_seen": "2026-12-21"
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "company": "Bosch",
+   "title": "Software Engineering Intern – Agentic AI Platform",
+   "location": "Sunnyvale, CA, United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - MSR AI Interaction and Learning",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "title": "Research Intern - Cryptography",
+   "location": "United States, Washington, Redmond",
    "regions": [
     "US"
    ],
    "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753",
-   "posted": "2026-12-21",
-   "first_seen": "2026-12-21"
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-23"
   },
   {
    "company": "Adobe",
@@ -2490,18 +2502,6 @@
   {
    "company": "Microsoft",
    "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
-   "posted": "2026-11-20",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
    "location": "United States, Washington, Redmond; United States, California, Mountain View",
    "regions": [
     "US"
@@ -2509,6 +2509,18 @@
    "tier": "research",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076159",
    "posted": "2026-11-19",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
+   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
+   "posted": "2026-11-20",
    "first_seen": "2026-11-20"
   },
   {
@@ -2562,18 +2574,6 @@
   {
    "company": "Microsoft",
    "title": "Research Intern - AI System Architecture Modeling and Performance",
-   "location": "United States, Washington, Redmond; United States, Oregon, Hillsboro",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI System Architecture Modeling and Performance",
    "location": "United States, Oregon, Hillsboro",
    "regions": [
     "US"
@@ -2582,6 +2582,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557077583",
    "posted": "2026-11-20",
    "first_seen": "2026-11-21"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI System Architecture Modeling and Performance",
+   "location": "United States, Washington, Redmond; United States, Oregon, Hillsboro",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-05"
   },
   {
    "company": "Microsoft",
@@ -2645,6 +2657,18 @@
   },
   {
    "company": "Microsoft",
+   "title": "Research Intern - Algorithms for Inference Acceleration",
+   "location": "United States, California, Mountain View",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Microsoft",
    "title": "Research Intern - Audio and Acoustics",
    "location": "United States, Washington, Redmond",
    "regions": [
@@ -2652,18 +2676,6 @@
    ],
    "tier": "research",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
-   "posted": "2026-10-08",
-   "first_seen": "2026-10-09"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Brain-Computer Interfaces",
-   "location": "United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
    "posted": "2026-10-08",
    "first_seen": "2026-10-09"
   },
@@ -2813,18 +2825,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - Gray Systems Lab (GSL)",
-   "location": "United States, Washington, Redmond; United States, California, Mountain View",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-   "posted": "2026-10-22",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "company": "Microsoft",
    "title": "Research Intern - Interactive Multimodal Futures Group (Situated, Social & Ubiquitous Computing)",
    "location": "United States, Washington, Redmond",
    "regions": [
@@ -2834,6 +2834,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
    "posted": "2026-10-14",
    "first_seen": "2026-11-01"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - MSR AI Interaction and Learning",
+   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
   },
   {
    "company": "Microsoft",
@@ -2898,18 +2910,6 @@
   {
    "company": "Microsoft",
    "title": "Research Intern - Machine Learning for Biology and Healthcare",
-   "location": "United States, Massachusetts, Cambridge",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
-   "posted": "2026-10-13",
-   "first_seen": "2026-10-14"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "location": "United States, Washington, Redmond",
    "regions": [
     "US"
@@ -2918,6 +2918,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
    "posted": "2026-11-25",
    "first_seen": "2026-11-27"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Machine Learning for Biology and Healthcare",
+   "location": "United States, Massachusetts, Cambridge",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
+   "posted": "2026-10-13",
+   "first_seen": "2026-10-14"
   },
   {
    "company": "Microsoft",
@@ -2954,18 +2966,6 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557070079",
    "posted": "2026-11-09",
    "first_seen": "2026-11-09"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Office of Applied Research",
-   "location": "United States, Washington, Redmond; United States, New York, New York",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
-   "posted": "2026-10-30",
-   "first_seen": "2026-10-31"
   },
   {
    "company": "Microsoft",
@@ -3062,18 +3062,6 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
    "posted": "2026-11-02",
    "first_seen": "2026-11-02"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Security Research: Internship Opportunities, SPEAR Team",
-   "location": "United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-17"
   },
   {
    "company": "Microsoft",
@@ -3966,24 +3954,24 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce Knowledge Graph) - 2027 Start (PhD)",
-   "location": "Seattle, Washington, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7676650607912601861",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce Knowledge Graph) - 2027 Start (PhD)",
    "location": "San Jose, California, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7676652813409552645",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce Knowledge Graph) - 2027 Start (PhD)",
+   "location": "Seattle, Washington, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7676650607912601861",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -4074,24 +4062,24 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7686283601340369205",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)",
    "location": "Seattle, Washington, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7672920375646488885",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)",
+   "location": "San Jose, California, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7686283601340369205",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -4110,24 +4098,24 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Video) - 2027 Start (PhD）",
-   "location": "Seattle, Washington, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7694040502082521397",
-   "posted": "",
-   "first_seen": "2026-10-08"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Video) - 2027 Start (PhD）",
    "location": "San Jose, California, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7694044547207268661",
+   "posted": "",
+   "first_seen": "2026-10-08"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Video) - 2027 Start (PhD）",
+   "location": "Seattle, Washington, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7694040502082521397",
    "posted": "",
    "first_seen": "2026-10-08"
   },
@@ -4182,24 +4170,24 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce User Growth) - 2027 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7694354937320868149",
-   "posted": "",
-   "first_seen": "2026-10-09"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce User Growth) - 2027 Start (PhD)",
    "location": "Seattle, Washington, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7694356134081972533",
+   "posted": "",
+   "first_seen": "2026-10-09"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce User Growth) - 2027 Start (PhD)",
+   "location": "San Jose, California, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7694354937320868149",
    "posted": "",
    "first_seen": "2026-10-09"
   },
@@ -4626,24 +4614,24 @@
   {
    "company": "TikTok",
    "title": "Research Scientist Intern (Trust and Safety - CV/NLP/Multimodal LLM) - 2027 Start (PhD)",
-   "location": "Seattle, Washington, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7662672903447988485",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Research Scientist Intern (Trust and Safety - CV/NLP/Multimodal LLM) - 2027 Start (PhD)",
    "location": "San Jose, California, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7662674242861074741",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Research Scientist Intern (Trust and Safety - CV/NLP/Multimodal LLM) - 2027 Start (PhD)",
+   "location": "Seattle, Washington, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7662672903447988485",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -4696,16 +4684,16 @@
    "first_seen": "2026-09-24"
   },
   {
-   "company": "Kodiak",
-   "title": "Hardware Internships - General Application",
-   "location": "Mountain View, CA",
+   "company": "Microsoft",
+   "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+   "location": "United States, Washington, Redmond",
    "regions": [
     "US"
    ],
    "tier": "eng",
-   "url": "https://job-boards.greenhouse.io/kodiak/jobs/4562504009",
-   "posted": "2026-12-21",
-   "first_seen": "2026-12-21"
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-23"
   },
   {
    "company": "Adobe",
@@ -4850,18 +4838,6 @@
    "url": "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
    "posted": "2026-11-14",
    "first_seen": "2026-11-14"
-  },
-  {
-   "company": "Amazon",
-   "title": "Data Center Infrastructure Engineering Intern, Colocation Regional Engineering",
-   "location": "Singapore,  Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering",
-   "posted": "2026-10-06",
-   "first_seen": "2026-10-17"
   },
   {
    "company": "Amazon",
@@ -5111,6 +5087,30 @@
     "US"
    ],
    "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
@@ -5148,30 +5148,6 @@
    ],
    "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
    "posted": "2026-12-04",
    "first_seen": "2026-12-04"
   },
@@ -5462,6 +5438,18 @@
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/Power-Integrity-Intern-Worker-Engineer_JR0289171",
    "posted": "",
    "first_seen": "2026-11-13"
+  },
+  {
+   "company": "Kodiak",
+   "title": "Hardware Internships - General Application",
+   "location": "Mountain View, CA",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://job-boards.greenhouse.io/kodiak/jobs/4562504009",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
   },
   {
    "company": "Microsoft",
@@ -5898,24 +5886,24 @@
   {
    "company": "TikTok",
    "title": "Backend Software Engineer Intern (Global E-Commerce) - 2027 Summer",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://lifeattiktok.com/search/7668834837268138293",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern (Global E-Commerce) - 2027 Summer",
    "location": "Seattle, Washington, United States of America",
    "regions": [
     "US"
    ],
    "tier": "eng",
    "url": "https://lifeattiktok.com/search/7668834837268416821",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern (Global E-Commerce) - 2027 Summer",
+   "location": "San Jose, California, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://lifeattiktok.com/search/7668834837268138293",
    "posted": "",
    "first_seen": "2026-09-24"
   },
