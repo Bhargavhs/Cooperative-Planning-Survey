@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 19:22 UTC",
+ "updated": "2026-12-25 19:10 UTC",
  "sources": [
   {
    "source": "Adobe (Workday)",
@@ -1326,18 +1326,6 @@
   {
    "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-   "location": "Mountain View, CA, USA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
-   "posted": "2026-10-01",
-   "first_seen": "2026-10-01"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "location": "San Francisco, CA, USA",
    "regions": [
     "US"
@@ -1346,6 +1334,18 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
    "posted": "2026-10-23",
    "first_seen": "2026-10-24"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
+   "posted": "2026-10-01",
+   "first_seen": "2026-10-01"
   },
   {
    "company": "Waymo",
@@ -1802,42 +1802,6 @@
    "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Brain-Computer Interfaces",
-   "location": "United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
-   "posted": "2026-10-08",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Gray Systems Lab (GSL)",
-   "location": "United States, Washington, Redmond; United States, California, Mountain View",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-   "posted": "2026-10-22",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Office of Applied Research",
-   "location": "United States, Washington, Redmond; United States, New York, New York",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
-   "posted": "2026-10-30",
-   "first_seen": "2026-12-24"
   },
   {
    "company": "Adobe",
@@ -2693,6 +2657,18 @@
   },
   {
    "company": "Microsoft",
+   "title": "Research Intern - Brain-Computer Interfaces",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
+   "posted": "2026-10-08",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "company": "Microsoft",
    "title": "Research Intern - CXL Memory",
    "location": "United States, California, Mountain View",
    "regions": [
@@ -2849,6 +2825,18 @@
   },
   {
    "company": "Microsoft",
+   "title": "Research Intern - Gray Systems Lab (GSL)",
+   "location": "United States, Washington, Redmond; United States, California, Mountain View",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
+   "posted": "2026-10-22",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "company": "Microsoft",
    "title": "Research Intern - Interactive Multimodal Futures Group (Situated, Social & Ubiquitous Computing)",
    "location": "United States, Washington, Redmond",
    "regions": [
@@ -2934,18 +2922,6 @@
   {
    "company": "Microsoft",
    "title": "Research Intern - Machine Learning for Biology and Healthcare",
-   "location": "United States, Massachusetts, Cambridge",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
-   "posted": "2026-10-13",
-   "first_seen": "2026-10-14"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "location": "United States, Washington, Redmond",
    "regions": [
     "US"
@@ -2954,6 +2930,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
    "posted": "2026-11-25",
    "first_seen": "2026-11-27"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Machine Learning for Biology and Healthcare",
+   "location": "United States, Massachusetts, Cambridge",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
+   "posted": "2026-10-13",
+   "first_seen": "2026-10-14"
   },
   {
    "company": "Microsoft",
@@ -2990,6 +2978,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557070079",
    "posted": "2026-11-09",
    "first_seen": "2026-11-09"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Office of Applied Research",
+   "location": "United States, Washington, Redmond; United States, New York, New York",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
+   "posted": "2026-10-30",
+   "first_seen": "2026-12-24"
   },
   {
    "company": "Microsoft",
@@ -5099,6 +5099,30 @@
     "US"
    ],
    "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
@@ -5136,30 +5160,6 @@
    ],
    "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
    "posted": "2026-12-04",
    "first_seen": "2026-12-04"
   },
@@ -5814,24 +5814,24 @@
   {
    "company": "TikTok",
    "title": "(General Hire) Software Engineer Intern (Trust and Safety-Engineering) - 2027 Summer",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://lifeattiktok.com/search/7662700594251958581",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "(General Hire) Software Engineer Intern (Trust and Safety-Engineering) - 2027 Summer",
    "location": "Seattle, Washington, United States of America",
    "regions": [
     "US"
    ],
    "tier": "eng",
    "url": "https://lifeattiktok.com/search/7662684280234232117",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "(General Hire) Software Engineer Intern (Trust and Safety-Engineering) - 2027 Summer",
+   "location": "San Jose, California, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://lifeattiktok.com/search/7662700594251958581",
    "posted": "",
    "first_seen": "2026-09-24"
   },
