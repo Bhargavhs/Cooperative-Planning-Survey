@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 20:39 UTC",
+ "updated": "2026-12-30 23:36 UTC",
  "sources": [
   {
    "source": "Adobe (Workday)",
@@ -14,7 +14,7 @@
   {
    "source": "Amazon",
    "ok": true,
-   "count": 56
+   "count": 54
   },
   {
    "source": "Anthropic (Greenhouse)",
@@ -24,7 +24,7 @@
   {
    "source": "Bosch (SmartRecruiters)",
    "ok": true,
-   "count": 18
+   "count": 16
   },
   {
    "source": "CRED (Lever)",
@@ -119,12 +119,12 @@
   {
    "source": "Skydio (Ashby)",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "source": "TikTok",
    "ok": true,
-   "count": 182
+   "count": 180
   },
   {
    "source": "Toyota Research Institute (Lever)",
@@ -195,6 +195,18 @@
   }
  ],
  "jobs": [
+  {
+   "company": "Skydio",
+   "title": "Embedded Software Engineer Intern - Fall 2027",
+   "location": "San Mateo, California, United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
   {
    "company": "Amazon",
    "title": "2027 Applied Science Internship - Robotics - United States",
@@ -1913,18 +1925,6 @@
   },
   {
    "company": "Bosch",
-   "title": "AI Research Intern – Time Series Foundation Models",
-   "location": "Sunnyvale, California, United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161339309",
-   "posted": "2026-11-12",
-   "first_seen": "2026-11-12"
-  },
-  {
-   "company": "Bosch",
    "title": "AI Research Intern: Wireless Foundation Models",
    "location": "Pittsburgh, PA, United States",
    "regions": [
@@ -2006,18 +2006,6 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161841434",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16"
-  },
-  {
-   "company": "Bosch",
-   "title": "Software Engineering Intern – Agentic AI Platform",
-   "location": "Sunnyvale, CA, United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
-   "posted": "2026-12-22",
-   "first_seen": "2026-12-23"
   },
   {
    "company": "Databricks",
@@ -3990,24 +3978,24 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7686283601340369205",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)",
    "location": "Seattle, Washington, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7672920375646488885",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)",
+   "location": "San Jose, California, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7686283601340369205",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -4026,24 +4014,24 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Video) - 2027 Start (PhD）",
-   "location": "Seattle, Washington, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7694040502082521397",
-   "posted": "",
-   "first_seen": "2026-10-08"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Video) - 2027 Start (PhD）",
    "location": "San Jose, California, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7694044547207268661",
+   "posted": "",
+   "first_seen": "2026-10-08"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Video) - 2027 Start (PhD）",
+   "location": "Seattle, Washington, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7694040502082521397",
    "posted": "",
    "first_seen": "2026-10-08"
   },
@@ -4098,24 +4086,24 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce User Growth) - 2027 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7694354937320868149",
-   "posted": "",
-   "first_seen": "2026-10-09"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce User Growth) - 2027 Start (PhD)",
    "location": "Seattle, Washington, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7694356134081972533",
+   "posted": "",
+   "first_seen": "2026-10-09"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce User Growth) - 2027 Start (PhD)",
+   "location": "San Jose, California, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7694354937320868149",
    "posted": "",
    "first_seen": "2026-10-09"
   },
@@ -4517,18 +4505,6 @@
   },
   {
    "company": "TikTok",
-   "title": "Research Scientist Intern (TikTok-Neural Graphics and World Models) - 2027 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7667935738840090933",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
    "title": "Research Scientist Intern (TikTok-Recommendation) - 2027 Start (PhD)",
    "location": "San Jose, California, United States of America",
    "regions": [
@@ -4542,24 +4518,24 @@
   {
    "company": "TikTok",
    "title": "Research Scientist Intern (Trust and Safety - CV/NLP/Multimodal LLM) - 2027 Start (PhD)",
-   "location": "Seattle, Washington, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7662672903447988485",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Research Scientist Intern (Trust and Safety - CV/NLP/Multimodal LLM) - 2027 Start (PhD)",
    "location": "San Jose, California, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7662674242861074741",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Research Scientist Intern (Trust and Safety - CV/NLP/Multimodal LLM) - 2027 Start (PhD)",
+   "location": "Seattle, Washington, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7662672903447988485",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -4610,6 +4586,18 @@
    "url": "https://lifeattiktok.com/search/7670062655184308533",
    "posted": "",
    "first_seen": "2026-09-24"
+  },
+  {
+   "company": "Amazon",
+   "title": "Systems Development Engineer Intern, (US) 2027",
+   "location": "Bellevue, WA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10573984/systems-development-engineer-intern-us-2027",
+   "posted": "2026-10-08",
+   "first_seen": "2026-12-30"
   },
   {
    "company": "Adobe",
@@ -4769,18 +4757,6 @@
   },
   {
    "company": "Amazon",
-   "title": "Field Engineer Intern, Fielding Engineering",
-   "location": "Singapore,  Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10589523/field-engineer-intern-fielding-engineering",
-   "posted": "2026-10-27",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "company": "Amazon",
    "title": "Front-End Engineer Internship – 2027 (US)",
    "location": "Seattle, WA United States",
    "regions": [
@@ -4829,18 +4805,6 @@
   },
   {
    "company": "Amazon",
-   "title": "Infrastructure Partner Management Intern, AWS Infrastructure Services",
-   "location": "Singapore,  Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10587269/infrastructure-partner-management-intern-aws-infrastructure-services",
-   "posted": "2026-10-23",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "company": "Amazon",
    "title": "Network Development Engineer Intern, 2027 Summer",
    "location": "Seattle, WA United States",
    "regions": [
@@ -4850,18 +4814,6 @@
    "url": "https://www.amazon.jobs/en/jobs/10590368/network-development-engineer-intern-2027-summer",
    "posted": "2026-10-27",
    "first_seen": "2026-10-28"
-  },
-  {
-   "company": "Amazon",
-   "title": "Project Engineer Intern",
-   "location": "Singapore,  Singapore",
-   "regions": [
-    "SG"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10597425/project-engineer-intern",
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-05"
   },
   {
    "company": "Amazon",
@@ -5015,30 +4967,6 @@
     "US"
    ],
    "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
    "posted": "2026-12-04",
    "first_seen": "2026-12-04"
@@ -5064,6 +4992,30 @@
    ],
    "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
    "posted": "2026-12-04",
    "first_seen": "2026-12-04"
   },
@@ -5814,24 +5766,24 @@
   {
    "company": "TikTok",
    "title": "Backend Software Engineer Intern (Global E-Commerce) - 2027 Summer",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://lifeattiktok.com/search/7668834837268138293",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern (Global E-Commerce) - 2027 Summer",
    "location": "Seattle, Washington, United States of America",
    "regions": [
     "US"
    ],
    "tier": "eng",
    "url": "https://lifeattiktok.com/search/7668834837268416821",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern (Global E-Commerce) - 2027 Summer",
+   "location": "San Jose, California, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://lifeattiktok.com/search/7668834837268138293",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -6206,18 +6158,6 @@
    "url": "https://lifeattiktok.com/search/7668635915812342069",
    "posted": "",
    "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Software Engineer - Intern (TikTok Search) - 2027 Start",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://lifeattiktok.com/search/7704696088079010053",
-   "posted": "",
-   "first_seen": "2026-11-12"
   },
   {
    "company": "TikTok",
