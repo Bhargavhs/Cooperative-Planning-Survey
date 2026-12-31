@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 23:36 UTC",
+ "updated": "2026-12-31 20:24 UTC",
  "sources": [
   {
    "source": "Adobe (Workday)",
@@ -14,7 +14,7 @@
   {
    "source": "Amazon",
    "ok": true,
-   "count": 54
+   "count": 55
   },
   {
    "source": "Anthropic (Greenhouse)",
@@ -78,8 +78,8 @@
   },
   {
    "source": "Microsoft",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 72
   },
   {
    "source": "Motional (Greenhouse)",
@@ -94,7 +94,7 @@
   {
    "source": "Nuro (Greenhouse)",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "source": "OpenAI (Ashby)",
@@ -196,16 +196,16 @@
  ],
  "jobs": [
   {
-   "company": "Skydio",
-   "title": "Embedded Software Engineer Intern - Fall 2027",
-   "location": "San Mateo, California, United States",
+   "company": "Nuro",
+   "title": "2027 Summer Intern, Embedded Software Engineer",
+   "location": "Mountain View, California (HQ)",
    "regions": [
     "US"
    ],
    "tier": "core",
-   "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+   "url": "https://nuro.ai/careersitem?gh_jid=8470421",
    "posted": "2026-12-30",
-   "first_seen": "2026-12-30"
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Amazon",
@@ -722,6 +722,18 @@
    "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52",
    "posted": "2026-12-15",
    "first_seen": "2026-12-15"
+  },
+  {
+   "company": "Skydio",
+   "title": "Embedded Software Engineer Intern - Fall 2027",
+   "location": "San Mateo, California, United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   {
    "company": "Skydio",
@@ -1326,18 +1338,6 @@
   {
    "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-   "location": "San Francisco, CA, USA",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
-   "posted": "2026-10-23",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "location": "Mountain View, CA, USA",
    "regions": [
     "US"
@@ -1346,6 +1346,18 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
    "posted": "2026-10-01",
    "first_seen": "2026-10-01"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+   "location": "San Francisco, CA, USA",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+   "posted": "2026-10-23",
+   "first_seen": "2026-10-24"
   },
   {
    "company": "Waymo",
@@ -1790,6 +1802,114 @@
    "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
+   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Frameworks",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Azure Research - Systems",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Efficient AI",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Foundational Models & Agent",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557052982",
+   "posted": "2026-11-02",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Large Language Model Foundations",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Mind Gliders",
+   "location": "United States, Washington, Redmond; United States, Massachusetts, Cambridge",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Quantum Applications",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Adobe",
@@ -2502,18 +2622,6 @@
   {
    "company": "Microsoft",
    "title": "Research Intern - AI System Architecture Modeling and Performance",
-   "location": "United States, Oregon, Hillsboro",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557077583",
-   "posted": "2026-11-20",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI System Architecture Modeling and Performance",
    "location": "United States, Washington, Redmond; United States, Oregon, Hillsboro",
    "regions": [
     "US"
@@ -2522,6 +2630,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
    "posted": "2026-12-04",
    "first_seen": "2026-12-05"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI System Architecture Modeling and Performance",
+   "location": "United States, Oregon, Hillsboro",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557077583",
+   "posted": "2026-11-20",
+   "first_seen": "2026-11-21"
   },
   {
    "company": "Microsoft",
@@ -2838,18 +2958,6 @@
   {
    "company": "Microsoft",
    "title": "Research Intern - Machine Learning for Biology and Healthcare",
-   "location": "United States, Massachusetts, Cambridge",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
-   "posted": "2026-10-13",
-   "first_seen": "2026-10-14"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "location": "United States, Washington, Redmond",
    "regions": [
     "US"
@@ -2858,6 +2966,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
    "posted": "2026-11-25",
    "first_seen": "2026-11-27"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Machine Learning for Biology and Healthcare",
+   "location": "United States, Massachusetts, Cambridge",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
+   "posted": "2026-10-13",
+   "first_seen": "2026-10-14"
   },
   {
    "company": "Microsoft",
@@ -3978,24 +4098,24 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)",
-   "location": "Seattle, Washington, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7672920375646488885",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)",
    "location": "San Jose, California, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7686283601340369205",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)",
+   "location": "Seattle, Washington, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7672920375646488885",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -4014,24 +4134,24 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Video) - 2027 Start (PhD）",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7694044547207268661",
-   "posted": "",
-   "first_seen": "2026-10-08"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Video) - 2027 Start (PhD）",
    "location": "Seattle, Washington, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7694040502082521397",
+   "posted": "",
+   "first_seen": "2026-10-08"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Video) - 2027 Start (PhD）",
+   "location": "San Jose, California, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7694044547207268661",
    "posted": "",
    "first_seen": "2026-10-08"
   },
@@ -4086,24 +4206,24 @@
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern (E-Commerce User Growth) - 2027 Start (PhD)",
-   "location": "Seattle, Washington, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7694356134081972533",
-   "posted": "",
-   "first_seen": "2026-10-09"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern (E-Commerce User Growth) - 2027 Start (PhD)",
    "location": "San Jose, California, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7694354937320868149",
+   "posted": "",
+   "first_seen": "2026-10-09"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (E-Commerce User Growth) - 2027 Start (PhD)",
+   "location": "Seattle, Washington, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7694356134081972533",
    "posted": "",
    "first_seen": "2026-10-09"
   },
@@ -4518,24 +4638,24 @@
   {
    "company": "TikTok",
    "title": "Research Scientist Intern (Trust and Safety - CV/NLP/Multimodal LLM) - 2027 Start (PhD)",
-   "location": "San Jose, California, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://lifeattiktok.com/search/7662674242861074741",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Research Scientist Intern (Trust and Safety - CV/NLP/Multimodal LLM) - 2027 Start (PhD)",
    "location": "Seattle, Washington, United States of America",
    "regions": [
     "US"
    ],
    "tier": "research",
    "url": "https://lifeattiktok.com/search/7662672903447988485",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Research Scientist Intern (Trust and Safety - CV/NLP/Multimodal LLM) - 2027 Start (PhD)",
+   "location": "San Jose, California, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://lifeattiktok.com/search/7662674242861074741",
    "posted": "",
    "first_seen": "2026-09-24"
   },
@@ -4589,15 +4709,15 @@
   },
   {
    "company": "Amazon",
-   "title": "Systems Development Engineer Intern, (US) 2027",
-   "location": "Bellevue, WA United States",
+   "title": "Cloud Hardware Development Engineer intern, Summer 2027",
+   "location": "Seattle, WA United States",
    "regions": [
     "US"
    ],
    "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10573984/systems-development-engineer-intern-us-2027",
-   "posted": "2026-10-08",
-   "first_seen": "2026-12-30"
+   "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Adobe",
@@ -4955,6 +5075,30 @@
     "US"
    ],
    "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
@@ -5003,31 +5147,19 @@
     "US"
    ],
    "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
   },
@@ -5081,15 +5213,15 @@
   },
   {
    "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
+   "title": "Systems Development Engineer Intern, (US) 2027",
+   "location": "Bellevue, WA United States",
    "regions": [
     "US"
    ],
    "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08"
+   "url": "https://www.amazon.jobs/en/jobs/10573984/systems-development-engineer-intern-us-2027",
+   "posted": "2026-10-08",
+   "first_seen": "2026-12-30"
   },
   {
    "company": "Amazon",
@@ -5766,24 +5898,24 @@
   {
    "company": "TikTok",
    "title": "Backend Software Engineer Intern (Global E-Commerce) - 2027 Summer",
-   "location": "Seattle, Washington, United States of America",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://lifeattiktok.com/search/7668834837268416821",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern (Global E-Commerce) - 2027 Summer",
    "location": "San Jose, California, United States of America",
    "regions": [
     "US"
    ],
    "tier": "eng",
    "url": "https://lifeattiktok.com/search/7668834837268138293",
+   "posted": "",
+   "first_seen": "2026-09-24"
+  },
+  {
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern (Global E-Commerce) - 2027 Summer",
+   "location": "Seattle, Washington, United States of America",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://lifeattiktok.com/search/7668834837268416821",
    "posted": "",
    "first_seen": "2026-09-24"
   },
