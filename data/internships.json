@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31 20:24 UTC",
+ "updated": "2027-01-01 20:50 UTC",
  "sources": [
   {
    "source": "Adobe (Workday)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "source": "Agility Robotics (Greenhouse)",
@@ -63,8 +63,8 @@
   },
   {
    "source": "Intel (Workday)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "source": "Kodiak (Greenhouse)",
@@ -79,7 +79,7 @@
   {
    "source": "Microsoft",
    "ok": true,
-   "count": 72
+   "count": 70
   },
   {
    "source": "Motional (Greenhouse)",
@@ -195,18 +195,6 @@
   }
  ],
  "jobs": [
-  {
-   "company": "Nuro",
-   "title": "2027 Summer Intern, Embedded Software Engineer",
-   "location": "Mountain View, California (HQ)",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://nuro.ai/careersitem?gh_jid=8470421",
-   "posted": "2026-12-30",
-   "first_seen": "2026-12-31"
-  },
   {
    "company": "Amazon",
    "title": "2027 Applied Science Internship - Robotics - United States",
@@ -362,18 +350,6 @@
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
    "posted": "2026-12-14",
    "first_seen": "2026-12-15"
-  },
-  {
-   "company": "Intel",
-   "title": "Robotics PhD Intern",
-   "location": "US, Oregon, Hillsboro; US, Arizona, Phoenix",
-   "regions": [
-    "US"
-   ],
-   "tier": "core",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Robotics-PhD-Intern_JR0288833",
-   "posted": "",
-   "first_seen": "2026-11-04"
   },
   {
    "company": "Kodiak",
@@ -650,6 +626,18 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
    "posted": "",
    "first_seen": "2026-11-25"
+  },
+  {
+   "company": "Nuro",
+   "title": "2027 Summer Intern, Embedded Software Engineer",
+   "location": "Mountain View, California (HQ)",
+   "regions": [
+    "US"
+   ],
+   "tier": "core",
+   "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Nuro",
@@ -1804,112 +1792,64 @@
    "first_seen": "2026-12-08"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "company": "Adobe",
+   "title": "2027 Intern - Design Research",
+   "location": "San Jose; San Francisco",
    "regions": [
     "US"
    ],
    "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
-   "posted": "2026-11-20",
-   "first_seen": "2026-12-31"
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Research_R173610",
+   "posted": "",
+   "first_seen": "2027-01-01"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - AI Frameworks",
-   "location": "United States, Washington, Redmond",
+   "company": "Adobe",
+   "title": "2027 Intern - GTM AI Engineer Intern",
+   "location": "San Jose",
    "regions": [
     "US"
    ],
    "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
-   "posted": "2026-12-28",
-   "first_seen": "2026-12-31"
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+   "posted": "",
+   "first_seen": "2027-01-01"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Azure Research - Systems",
-   "location": "United States, Washington, Redmond",
+   "company": "Adobe",
+   "title": "2027 Intern - User Researcher",
+   "location": "San Jose",
    "regions": [
     "US"
    ],
    "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
-   "posted": "2026-12-31",
-   "first_seen": "2026-12-31"
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---User-Researcher_R174117",
+   "posted": "",
+   "first_seen": "2027-01-01"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "company": "Intel",
+   "title": "AI/LLM Engineering PhD Intern",
+   "location": "US, Oregon, Hillsboro",
    "regions": [
     "US"
    ],
    "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-31"
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233",
+   "posted": "",
+   "first_seen": "2027-01-01"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Efficient AI",
-   "location": "United States, Washington, Redmond",
+   "company": "Intel",
+   "title": "Research PhD Intern - AI Systems",
+   "location": "US, Oregon, Hillsboro",
    "regions": [
     "US"
    ],
    "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Foundational Models & Agent",
-   "location": "United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557052982",
-   "posted": "2026-11-02",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Large Language Model Foundations",
-   "location": "United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
-   "posted": "2026-12-31",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Mind Gliders",
-   "location": "United States, Washington, Redmond; United States, Massachusetts, Cambridge",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Quantum Applications",
-   "location": "United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
-   "posted": "2026-11-20",
-   "first_seen": "2026-12-31"
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305",
+   "posted": "",
+   "first_seen": "2027-01-01"
   },
   {
    "company": "Adobe",
@@ -2267,18 +2207,6 @@
     "US"
    ],
    "tier": "research",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139",
-   "posted": "",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "company": "Intel",
-   "title": "AI Data Science / Software Engineering PhD Intern New 2027",
-   "location": "US, Oregon, Hillsboro",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136",
    "posted": "",
    "first_seen": "2026-10-21"
@@ -2297,18 +2225,6 @@
   },
   {
    "company": "Intel",
-   "title": "AI Data Science / Software Engineering PhD Intern New 2027",
-   "location": "US, California, Santa Clara",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288138",
-   "posted": "",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "company": "Intel",
    "title": "Module Engineer PhD Intern New 2027",
    "location": "US, Oregon, Hillsboro",
    "regions": [
@@ -2318,42 +2234,6 @@
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951",
    "posted": "",
    "first_seen": "2026-10-15"
-  },
-  {
-   "company": "Intel",
-   "title": "Module Engineering - PhD Intern",
-   "location": "US, Oregon, Hillsboro",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineering-PhD-Intern-New-2027_JR0287020",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "Intel",
-   "title": "Module Engineering - PhD Intern (Advanced Wet Etch and Cleans)",
-   "location": "US, Oregon, Hillsboro",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineering---PhD-Intern_JR0287975",
-   "posted": "",
-   "first_seen": "2026-10-12"
-  },
-  {
-   "company": "Intel",
-   "title": "Module Engineering PhD Intern - Wet Etch",
-   "location": "US, Oregon, Hillsboro",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineering-PhD-Intern---Wet-Etch_JR0287047",
-   "posted": "",
-   "first_seen": "2026-09-24"
   },
   {
    "company": "Intel",
@@ -2369,18 +2249,6 @@
   },
   {
    "company": "Intel",
-   "title": "Process Integ and Yield Eng PhD Intern Grade 029",
-   "location": "US, Oregon, Hillsboro",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Process-Integ-and-Yield-Eng-PhD-Intern-Grade-029_JR0288084",
-   "posted": "",
-   "first_seen": "2026-10-20"
-  },
-  {
-   "company": "Intel",
    "title": "Process Integ and Yield Eng PhD Intern Grade 029 new 2027",
    "location": "US, Oregon, Hillsboro",
    "regions": [
@@ -2390,18 +2258,6 @@
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Process-Integ-and-Yield-Eng-PhD-Intern-Grade-029-new-2027_JR0288083",
    "posted": "",
    "first_seen": "2026-10-16"
-  },
-  {
-   "company": "Intel",
-   "title": "Process Integration Development Engineer PhD Intern New 2027",
-   "location": "US, Oregon, Hillsboro",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer-PhD-Intern-New-2027_JR0287977",
-   "posted": "",
-   "first_seen": "2026-10-12"
   },
   {
    "company": "Intel",
@@ -2417,30 +2273,6 @@
   },
   {
    "company": "Intel",
-   "title": "Research Scientist PhD Intern - Graphics, ML",
-   "location": "Virtual US",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525",
-   "posted": "",
-   "first_seen": "2026-09-30"
-  },
-  {
-   "company": "Intel",
-   "title": "Semiconductor Device Modeling PhD Intern",
-   "location": "US, Oregon, Hillsboro",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Semiconductor-Device-Modeling-Intern_JR0289406",
-   "posted": "",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "company": "Intel",
    "title": "Software Engineering - PhD Intern",
    "location": "US, Oregon, Hillsboro",
    "regions": [
@@ -2450,42 +2282,6 @@
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1",
    "posted": "",
    "first_seen": "2026-10-02"
-  },
-  {
-   "company": "Intel",
-   "title": "Software Research Engineering - (PhD Intern)",
-   "location": "US, Oregon, Hillsboro",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Research-Engineering----PhD-Intern-_JR0287019",
-   "posted": "",
-   "first_seen": "2026-10-08"
-  },
-  {
-   "company": "Intel",
-   "title": "System Technology Research Engineer - (PhD Intern)",
-   "location": "US, Oregon, Hillsboro; US, California, Santa Clara; US, Texas, Austin",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/System-Technology-Research-Engineer----PhD-Intern-_JR0287000",
-   "posted": "",
-   "first_seen": "2026-09-24"
-  },
-  {
-   "company": "Intel",
-   "title": "Thin Films Module Engineering - PhD Intern",
-   "location": "US, Oregon, Hillsboro",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Thin-Films-Module-Engineering---PhD-Intern_JR0288074",
-   "posted": "",
-   "first_seen": "2026-10-20"
   },
   {
    "company": "Microsoft",
@@ -2537,18 +2333,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "Data Science: PhD Internship Opportunities - Redmond",
-   "location": "United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556982928",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "company": "Microsoft",
    "title": "Research Intern - AI & Human Systems",
    "location": "United States, New York, New York; United States, Massachusetts, Cambridge",
    "regions": [
@@ -2573,6 +2357,18 @@
   },
   {
    "company": "Microsoft",
+   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
+   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Microsoft",
    "title": "Research Intern - AI Coding Agents",
    "location": "United States, Washington, Redmond",
    "regions": [
@@ -2582,6 +2378,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
    "posted": "2026-11-13",
    "first_seen": "2026-11-14"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Frameworks",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Microsoft",
@@ -2729,6 +2537,18 @@
   },
   {
    "company": "Microsoft",
+   "title": "Research Intern - Azure Research - Systems",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Microsoft",
    "title": "Research Intern - Brain-Computer Interfaces",
    "location": "United States, Washington, Redmond",
    "regions": [
@@ -2762,6 +2582,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053024",
    "posted": "2026-11-02",
    "first_seen": "2026-12-17"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Microsoft",
@@ -2837,6 +2669,18 @@
   },
   {
    "company": "Microsoft",
+   "title": "Research Intern - Efficient AI",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Microsoft",
    "title": "Research Intern - Efficient AI Software Systems",
    "location": "United States, Washington, Redmond",
    "regions": [
@@ -2846,6 +2690,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
    "posted": "2026-10-15",
    "first_seen": "2026-10-16"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Foundational Models & Agent",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557052982",
+   "posted": "2026-11-02",
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Microsoft",
@@ -2882,6 +2738,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
    "posted": "2026-10-14",
    "first_seen": "2026-11-01"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Large Language Model Foundations",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Microsoft",
@@ -2993,6 +2861,18 @@
   },
   {
    "company": "Microsoft",
+   "title": "Research Intern - Mind Gliders",
+   "location": "United States, Washington, Redmond; United States, Massachusetts, Cambridge",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Microsoft",
    "title": "Research Intern - Next-Generation AI Agents",
    "location": "United States, Washington, Redmond",
    "regions": [
@@ -3038,6 +2918,18 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557021663",
    "posted": "2026-09-30",
    "first_seen": "2026-10-01"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Quantum Applications",
+   "location": "United States, Washington, Redmond",
+   "regions": [
+    "US"
+   ],
+   "tier": "research",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Microsoft",
@@ -4708,16 +4600,16 @@
    "first_seen": "2026-09-24"
   },
   {
-   "company": "Amazon",
-   "title": "Cloud Hardware Development Engineer intern, Summer 2027",
-   "location": "Seattle, WA United States",
+   "company": "Adobe",
+   "title": "2027 Intern - Design Engineer",
+   "location": "San Jose; San Francisco",
    "regions": [
     "US"
    ],
    "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
-   "posted": "2026-12-31",
-   "first_seen": "2026-12-31"
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616",
+   "posted": "",
+   "first_seen": "2027-01-01"
   },
   {
    "company": "Adobe",
@@ -4826,6 +4718,18 @@
    "url": "https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027",
    "posted": "2026-08-27",
    "first_seen": "2026-09-24"
+  },
+  {
+   "company": "Amazon",
+   "title": "Cloud Hardware Development Engineer intern, Summer 2027",
+   "location": "Seattle, WA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Amazon",
@@ -5099,7 +5003,7 @@
     "US"
    ],
    "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
+   "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
   },
@@ -5147,30 +5051,6 @@
     "US"
    ],
    "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, CA United States",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
@@ -5208,6 +5088,30 @@
    ],
    "tier": "eng",
    "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, CA United States",
+   "regions": [
+    "US"
+   ],
+   "tier": "eng",
+   "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
   },
@@ -5392,54 +5296,6 @@
    "first_seen": "2026-09-24"
   },
   {
-   "company": "Intel",
-   "title": "AI Hardware Engineering Intern",
-   "location": "US, California, Santa Clara; US, California, Folsom",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Hardware-Engineering-Intern_JR0287533",
-   "posted": "",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "company": "Intel",
-   "title": "AI-Driven Physical Design Engineering (PhD Intern)",
-   "location": "US, California, Santa Clara; US, Colorado, Fort Collins; US, Massachusetts, Beaver Brook; US, Oregon, Hillsboro",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Driven-Physical-Design-Engineering--PhD-Intern-_JR0287661",
-   "posted": "",
-   "first_seen": "2026-10-10"
-  },
-  {
-   "company": "Intel",
-   "title": "GPU Pre SIlicon Validation Intern",
-   "location": "Costa Rica, San Jose",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/GPU-Pre-SIlicon-Validation-Intern_JR0289484-1",
-   "posted": "",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "company": "Intel",
-   "title": "Power Integrity Intern Worker Engineer",
-   "location": "Costa Rica, San Jose",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/Power-Integrity-Intern-Worker-Engineer_JR0289171",
-   "posted": "",
-   "first_seen": "2026-11-13"
-  },
-  {
    "company": "Kodiak",
    "title": "Hardware Internships - General Application",
    "location": "Mountain View, CA",
@@ -5522,18 +5378,6 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
    "posted": "2026-12-09",
    "first_seen": "2026-12-11"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-   "location": "United States, Washington, Redmond",
-   "regions": [
-    "US"
-   ],
-   "tier": "eng",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08"
   },
   {
    "company": "Microsoft",
